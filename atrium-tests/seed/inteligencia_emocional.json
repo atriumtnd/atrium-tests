@@ -1,0 +1,181 @@
+{
+  "slug": "inteligencia-emocional-360",
+  "title": "Inteligência Emocional 360º",
+  "description": "Avalia quatro dimensões da inteligência emocional: Autoconsciência Emocional, Autocontrole Emocional, Empatia e Habilidades Sociais. Ao final, o participante recebe uma devolutiva gratuita e pode optar por um relatório premium detalhado com plano de evolução de 30 dias.",
+  "dimensions": [
+    "Autoconsciência Emocional",
+    "Autocontrole Emocional",
+    "Empatia",
+    "Habilidades Sociais"
+  ],
+  "items": [
+    {
+      "order": 1,
+      "text": "Quando estou passando por uma situação difícil, consigo perceber claramente quais emoções estou sentindo.",
+      "attribute": "Autoconsciência Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 2,
+      "text": "Quando sinto alguma emoção intensa, percebo facilmente as mudanças no meu corpo, como batimento cardíaco, respiração ou tensão muscular.",
+      "attribute": "Autoconsciência Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 3,
+      "text": "Consigo identificar rapidamente o que provocou uma mudança no meu estado emocional.",
+      "attribute": "Autoconsciência Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 4,
+      "text": "Quando sinto uma emoção, consigo dar um nome exato para o que estou sentindo (por exemplo: frustração, entusiasmo, alívio).",
+      "attribute": "Autoconsciência Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 5,
+      "text": "Consigo perceber logo no início quando meu estado emocional começa a mudar.",
+      "attribute": "Autoconsciência Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 6,
+      "text": "Consigo diferenciar claramente emoções que são parecidas, como raiva e frustração, ou tristeza e decepção.",
+      "attribute": "Autoconsciência Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 7,
+      "text": "Tenho clareza sobre como minhas emoções influenciam meus pensamentos e decisões.",
+      "attribute": "Autoconsciência Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 8,
+      "text": "Em situações estressantes, consigo manter a calma e evitar reações impulsivas.",
+      "attribute": "Autocontrole Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 9,
+      "text": "Quando fico chateado(a) ou irritado(a), consigo esperar um pouco antes de responder para pensar melhor no que vou dizer ou fazer.",
+      "attribute": "Autocontrole Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 10,
+      "text": "Mesmo quando estou irritado(a) ou triste, consigo manter minha atenção e continuar realizando minhas tarefas.",
+      "attribute": "Autocontrole Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 11,
+      "text": "Em conversas tensas ou discussões, consigo escolher minhas palavras e tom de voz para evitar piorar a situação.",
+      "attribute": "Autocontrole Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 12,
+      "text": "Quando perco a calma, consigo me recompor e recuperar o controle rapidamente.",
+      "attribute": "Autocontrole Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 13,
+      "text": "Quando recebo uma crítica que considero injusta, consigo manter um comportamento profissional e evitar reações negativas imediatas.",
+      "attribute": "Autocontrole Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 14,
+      "text": "Quando cometo um erro e preciso explicar a situação, consigo manter a calma e falar de forma equilibrada, mesmo que o ambiente esteja tenso.",
+      "attribute": "Autocontrole Emocional",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 15,
+      "text": "Consigo perceber quando alguém está desconfortável, mesmo que a pessoa não diga nada.",
+      "attribute": "Empatia",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 16,
+      "text": "Quando alguém está passando por uma situação difícil, consigo imaginar com clareza como essa pessoa deve estar se sentindo.",
+      "attribute": "Empatia",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 17,
+      "text": "Ajusto o tom e as palavras que uso ao conversar, levando em conta o estado emocional da outra pessoa.",
+      "attribute": "Empatia",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 18,
+      "text": "Consigo perceber quando alguém precisa de apoio emocional, mesmo que a pessoa não fale sobre isso.",
+      "attribute": "Empatia",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 19,
+      "text": "Ao tentar entender o que alguém está sentindo, lembro-me de experiências anteriores dessa pessoa para interpretar melhor suas emoções.",
+      "attribute": "Empatia",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 20,
+      "text": "Consigo perceber emoções sutis no rosto de uma pessoa, mesmo quando ela tenta escondê-las.",
+      "attribute": "Empatia",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 21,
+      "text": "Percebo rapidamente quando o clima ou humor de um grupo muda, mesmo sem que ninguém diga nada.",
+      "attribute": "Empatia",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 22,
+      "text": "Sinto facilidade para iniciar uma conversa com pessoas que acabei de conhecer.",
+      "attribute": "Habilidades Sociais",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 23,
+      "text": "Consigo manter uma conversa interessante, equilibrando o que falo e o que ouço da outra pessoa.",
+      "attribute": "Habilidades Sociais",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 24,
+      "text": "Quando ocorre um mal-entendido, consigo esclarecer a situação de forma calma e construtiva.",
+      "attribute": "Habilidades Sociais",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 25,
+      "text": "Quando preciso de ajuda ou de um favor, consigo pedir de forma educada e respeitosa.",
+      "attribute": "Habilidades Sociais",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 26,
+      "text": "Quando recebo uma crítica durante uma conversa, consigo responder de forma respeitosa e construtiva.",
+      "attribute": "Habilidades Sociais",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 27,
+      "text": "Procuro incluir outras pessoas em conversas ou atividades para que ninguém se sinta excluído.",
+      "attribute": "Habilidades Sociais",
+      "options": [1, 2, 3, 4, 5]
+    },
+    {
+      "order": 28,
+      "text": "Adapto minha forma de falar e meu vocabulário de acordo com o público ou situação.",
+      "attribute": "Habilidades Sociais",
+      "options": [1, 2, 3, 4, 5]
+    }
+  ]
+}
